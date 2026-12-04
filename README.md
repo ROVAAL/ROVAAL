@@ -122,7 +122,7 @@ control de permisos, panel de administración y base de datos.
 
 **Estado:** En desarrollo.
 
-### ROVAAL — Future Corporate
+### ROVAAL
 
 Desarrollo de mi identidad digital y portafolio tecnológico
 mediante GitHub, documentación técnica y recursos corporativos.
