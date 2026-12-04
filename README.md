@@ -1,67 +1,176 @@
 
 <div align="center">
 
-# ROVAAL
+  <img src="./assets/banners/rovaal-banner.png" width="100%" alt="Banner corporativo de ROVAAL">
 
-### Álvaro Carmona
+  <h1>Álvaro Carmona | ROVAAL</h1>
 
-**Administración de Sistemas | Infraestructura IT | Cloud & DevOps**
+  <p>
+    <strong>Sistemas informáticos · Redes · Infraestructura · Virtualización</strong>
+  </p>
 
-Estudiante de ASIR · Titulado en SMR · Huelva, España
+  <p>
+    <a href="#sobre-mí">Sobre mí</a> •
+    <a href="#tecnologías">Tecnologías</a> •
+    <a href="#proyectos-destacados">Proyectos</a> •
+    <a href="#formación">Formación</a> •
+    <a href="#objetivos-profesionales">Objetivos</a>
+  </p>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Perfil_profesional-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/acarfer1409/)
+  <img src="https://img.shields.io/badge/Ubicación-España-18181B?style=for-the-badge" alt="España">
+  <img src="https://img.shields.io/badge/Área-Sistemas-8B5CF6?style=for-the-badge" alt="Sistemas">
+  <img src="https://img.shields.io/badge/Estado-En_formación-2563EB?style=for-the-badge" alt="En formación">
 
 </div>
 
 ---
 
-## 👨‍💻 Sobre mí
+## Sobre mí
 
-Soy estudiante de **Administración de Sistemas Informáticos en Red (ASIR)** y titulado en **Sistemas Microinformáticos y Redes (SMR)**.
+Soy técnico en Sistemas Microinformáticos y Redes y actualmente
+curso Administración de Sistemas Informáticos en Red.
 
-Me interesa especialmente la administración de sistemas Linux, redes, virtualización y automatización de infraestructuras.
+Me interesa la administración de sistemas, la infraestructura
+tecnológica, las redes y la virtualización.
 
-Mi objetivo profesional es desarrollarme en el ámbito de **Cloud Engineering y DevOps**, construyendo soluciones de infraestructura eficientes, automatizadas y seguras.
+Mi objetivo es seguir desarrollando mis conocimientos mediante
+proyectos prácticos, formación continua y entornos reales de trabajo.
 
-## 🛠️ Tecnologías y herramientas
+```bash
+rovaal@github:~$ whoami
 
-**Sistemas operativos**
-- Linux
-- Windows y Windows Server
+Nombre: Álvaro Carmona
+Alias: ROVAAL
+Ubicación: España
+Área: Sistemas e infraestructura
+Estado: Formación continua
+Mentalidad: Aprender, construir y evolucionar
+```
 
-**Virtualización e infraestructura**
-- Proxmox VE
-- Administración de servidores
-- Redes y servicios de infraestructura
+---
 
-**Servicios y automatización**
-- HestiaCP
-- FOSSBilling
-- Integraciones mediante API
+## Tecnologías
 
-## 🚀 Proyectos destacados
+### Sistemas operativos
 
-### Infraestructura virtualizada y automatización de servicios
+<p>
+  <img src="https://img.shields.io/badge/Linux-18181B?style=for-the-badge&logo=linux&logoColor=FCC624" alt="Linux">
+  <img src="https://img.shields.io/badge/Windows-18181B?style=for-the-badge&logoColor=0078D6" alt="Windows">
+  <img src="https://img.shields.io/badge/Debian-18181B?style=for-the-badge&logo=debian&logoColor=A81D33" alt="Debian">
+  <img src="https://img.shields.io/badge/Ubuntu-18181B?style=for-the-badge&logo=ubuntu&logoColor=E95420" alt="Ubuntu">
+</p>
 
-Proyecto final de SMR centrado en el despliegue y administración de una infraestructura virtualizada utilizando Proxmox VE, Linux y herramientas de gestión de servicios web.
+### Infraestructura y virtualización
 
-**Tecnologías:** Proxmox VE · Linux · HestiaCP · FOSSBilling · API
+<p>
+  <img src="https://img.shields.io/badge/Proxmox-18181B?style=for-the-badge&logo=proxmox&logoColor=E57000" alt="Proxmox">
+  <img src="https://img.shields.io/badge/HestiaCP-18181B?style=for-the-badge&logoColor=60A5FA" alt="HestiaCP">
+  <img src="https://img.shields.io/badge/FOSSBilling-18181B?style=for-the-badge&logoColor=8B5CF6" alt="FOSSBilling">
+  <img src="https://img.shields.io/badge/Redes-18181B?style=for-the-badge&logoColor=FFFFFF" alt="Redes">
+</p>
 
-*Repositorio pendiente de incorporación a este perfil.*
+### Desarrollo y bases de datos
 
-## 📚 Actualmente aprendiendo
+<p>
+  <img src="https://img.shields.io/badge/HTML5-18181B?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML">
+  <img src="https://img.shields.io/badge/CSS3-18181B?style=for-the-badge&logo=css&logoColor=1572B6" alt="CSS">
+  <img src="https://img.shields.io/badge/PHP-18181B?style=for-the-badge&logo=php&logoColor=777BB4" alt="PHP">
+  <img src="https://img.shields.io/badge/MySQL-18181B?style=for-the-badge&logo=mysql&logoColor=4479A1" alt="MySQL">
+</p>
 
-- Administración avanzada de Linux.
-- Redes y servicios de sistemas.
-- Contenedores y automatización.
-- Cloud Computing.
-- Herramientas y metodologías DevOps.
+### Herramientas de trabajo
 
-## 🎯 Objetivo profesional
+<p>
+  <img src="https://img.shields.io/badge/Git-18181B?style=for-the-badge&logo=git&logoColor=F05032" alt="Git">
+  <img src="https://img.shields.io/badge/GitHub-18181B?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub">
+  <img src="https://img.shields.io/badge/VS_Code-18181B?style=for-the-badge&logoColor=007ACC" alt="Visual Studio Code">
+  <img src="https://img.shields.io/badge/XAMPP-18181B?style=for-the-badge&logo=xampp&logoColor=FB7A24" alt="XAMPP">
+</p>
 
-Continuar creciendo como administrador de sistemas y evolucionar hacia puestos de **Cloud Engineer y DevOps Engineer**, especializándome en infraestructura, automatización y seguridad.
+---
 
-## 📫 Contacto
+## Proyectos destacados
 
-- **LinkedIn:** [Álvaro Carmona](https://www.linkedin.com/in/acarfer1409/)
-- **GitHub:** [ROVAAL](https://github.com/ROVAAL)
+### Proyecto final de SMR
+
+Implementación de una infraestructura tecnológica basada en
+virtualización, administración de servidores y servicios de hosting.
+
+**Tecnologías:** Proxmox, Linux, HestiaCP, FOSSBilling y API.
+
+**Estado:** Finalizado.
+
+[Consultar repositorio del proyecto](https://github.com/AlvaroC05/PI_AlvaroCarmona)
+
+### OxaryCloud
+
+Proyecto orientado al diseño de una plataforma de infraestructura
+cloud automatizada, con especial atención a la virtualización,
+la administración de sistemas y la gestión de servicios.
+
+**Estado:** Proyecto futuro de ASIR, en fase de planificación.
+
+### Zero37
+
+Aplicación web académica con autenticación, gestión de usuarios,
+control de permisos, panel de administración y base de datos.
+
+**Tecnologías:** HTML, CSS, PHP y MySQL.
+
+**Estado:** Proyecto académico en desarrollo.
+
+---
+
+## Formación
+
+| Titulación | Estado |
+| :--- | :--- |
+| Sistemas Microinformáticos y Redes (SMR) | Finalizado |
+| Administración de Sistemas Informáticos en Red (ASIR) | En curso |
+| Formación técnica complementaria | En curso |
+
+---
+
+## Objetivos profesionales
+
+Actualmente estoy desarrollando mis conocimientos de sistemas,
+redes e infraestructura para posteriormente especializarme
+en las siguientes áreas:
+
+| Área | Objetivo |
+| :--- | :--- |
+| Cloud Computing | Infraestructura y servicios en la nube |
+| DevOps | Automatización y despliegue de servicios |
+| Data | Gestión y procesamiento de datos |
+| Ciberseguridad | Protección de sistemas e infraestructura |
+
+Estas áreas representan mis objetivos de especialización futura.
+
+---
+
+## Principios de trabajo
+
+- Aprendizaje continuo.
+- Desarrollo de proyectos prácticos.
+- Documentación técnica.
+- Automatización de procesos.
+- Mejora constante.
+- Seguridad y buenas prácticas.
+
+---
+
+<div align="center">
+
+  <img src="./assets/logos/rovaal-logo.png" width="110" alt="Logotipo ROVAAL">
+
+  <h3>ROVAAL</h3>
+
+  <p><em>Aprender. Construir. Evolucionar.</em></p>
+
+  <a href="https://github.com/ROVAAL">
+    <img src="https://img.shields.io/badge/GitHub-ROVAAL-18181B?style=for-the-badge&logo=github&logoColor=white" alt="GitHub ROVAAL">
+  </a>
+
+  <p>© 2026 ROVAAL</p>
+
+</div>
