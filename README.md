@@ -164,6 +164,16 @@ Estas áreas representan mis objetivos de especialización futura.
 
 ---
 
+## Estadísticas de GitHub
+
+<div align="center">
+
+  <img src="https://github-readme-stats.vercel.app/api?username=ROVAAL&show_icons=true&locale=es&custom_title=Estadísticas%20de%20ROVAAL&bg_color=09090B&title_color=A78BFA&text_color=FAFAFA&icon_color=60A5FA&border_color=8B5CF6&ring_color=8B5CF6" width="495" alt="Estadísticas de GitHub de ROVAAL">
+
+</div>
+
+---
+
 ## Principios de trabajo
 
 - Aprendizaje continuo.
