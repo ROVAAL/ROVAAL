@@ -1,0 +1,95 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="500" height="375"
+     viewBox="0 0 500 375">
+
+  <defs>
+    <linearGradient id="acento">
+      <stop offset="0%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#60A5FA"/>
+    </linearGradient>
+
+    <linearGradient id="fondo" x2="1" y2="1">
+      <stop offset="0%" stop-color="#09090B"/>
+      <stop offset="100%" stop-color="#151022"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="498" height="373"
+        rx="15" fill="url(#fondo)"
+        stroke="#8B5CF6" stroke-width="1"/>
+
+  <g font-family="Verdana, Arial, sans-serif">
+
+    <text x="25" y="38" fill="#A78BFA"
+          font-size="22" font-weight="bold">
+      Estadísticas de ROVAAL
+    </text>
+
+    <text x="25" y="59" fill="#A1A1AA"
+          font-size="11">
+      FUTURE CORPORATE
+    </text>
+
+    <rect x="25" y="75" width="450" height="2"
+          fill="url(#acento)"/>
+
+    
+    <circle cx="30" cy="105" r="4" fill="#60A5FA"/>
+    <text x="48" y="110" fill="#E4E4E7"
+          font-size="15">Repositorios públicos</text>
+    <text x="465" y="110" fill="#A78BFA"
+          font-size="17" font-weight="bold"
+          text-anchor="end">1</text>
+    
+    <circle cx="30" cy="142" r="4" fill="#60A5FA"/>
+    <text x="48" y="147" fill="#E4E4E7"
+          font-size="15">Estrellas recibidas</text>
+    <text x="465" y="147" fill="#A78BFA"
+          font-size="17" font-weight="bold"
+          text-anchor="end">0</text>
+    
+    <circle cx="30" cy="179" r="4" fill="#60A5FA"/>
+    <text x="48" y="184" fill="#E4E4E7"
+          font-size="15">Forks recibidos</text>
+    <text x="465" y="184" fill="#A78BFA"
+          font-size="17" font-weight="bold"
+          text-anchor="end">0</text>
+    
+    <circle cx="30" cy="216" r="4" fill="#60A5FA"/>
+    <text x="48" y="221" fill="#E4E4E7"
+          font-size="15">Seguidores</text>
+    <text x="465" y="221" fill="#A78BFA"
+          font-size="17" font-weight="bold"
+          text-anchor="end">0</text>
+    
+    <circle cx="30" cy="253" r="4" fill="#60A5FA"/>
+    <text x="48" y="258" fill="#E4E4E7"
+          font-size="15">Contribuciones del último año</text>
+    <text x="465" y="258" fill="#A78BFA"
+          font-size="17" font-weight="bold"
+          text-anchor="end">26</text>
+    
+    <circle cx="30" cy="290" r="4" fill="#60A5FA"/>
+    <text x="48" y="295" fill="#E4E4E7"
+          font-size="15">Pull requests del último año</text>
+    <text x="465" y="295" fill="#A78BFA"
+          font-size="17" font-weight="bold"
+          text-anchor="end">0</text>
+    
+
+    <line x1="25" y1="320" x2="475" y2="320"
+          stroke="#302640"/>
+
+    <text x="250" y="341" text-anchor="middle"
+          fill="#A1A1AA" font-size="11">
+      Última actualización: 04/12/2026
+    </text>
+
+    <text x="250" y="358" text-anchor="middle"
+          fill="#8B5CF6" font-size="10">
+      Aprender. Construir. Evolucionar.
+    </text>
+
+  </g>
+</svg>
