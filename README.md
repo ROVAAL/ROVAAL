@@ -45,7 +45,6 @@ Estado: Formación continua
 Mentalidad: Aprender, construir y evolucionar
 ```
 
----
 
 ## Tecnologías
 
@@ -55,72 +54,41 @@ mis conocimientos, experiencia práctica y objetivos de aprendizaje.
 ### Sistemas operativos
 
 <p>
-  <a href="./technologies/linux.md">
-    <img src="https://img.shields.io/badge/Linux-18181B?style=for-the-badge&logo=linux&logoColor=FCC624" alt="Linux">
-  </a>
-  <a href="./technologies/windows.md">
-    <img src="https://img.shields.io/badge/Windows-18181B?style=for-the-badge&logoColor=0078D6" alt="Windows">
-  </a>
-  <a href="./technologies/debian.md">
-    <img src="https://img.shields.io/badge/Debian-18181B?style=for-the-badge&logo=debian&logoColor=A81D33" alt="Debian">
-  </a>
-  <a href="./technologies/ubuntu.md">
-    <img src="https://img.shields.io/badge/Ubuntu-18181B?style=for-the-badge&logo=ubuntu&logoColor=E95420" alt="Ubuntu">
-  </a>
+  <a href="./technologies/linux.md"><img src="https://img.shields.io/badge/Linux-18181B?style=for-the-badge&logo=linux&logoColor=FCC624" alt="Linux"></a>
+  <a href="./technologies/windows.md"><img src="https://img.shields.io/badge/Windows-18181B?style=for-the-badge&logoColor=0078D6" alt="Windows"></a>
+  <a href="./technologies/debian.md"><img src="https://img.shields.io/badge/Debian-18181B?style=for-the-badge&logo=debian&logoColor=A81D33" alt="Debian"></a>
+  <a href="./technologies/ubuntu.md"><img src="https://img.shields.io/badge/Ubuntu-18181B?style=for-the-badge&logo=ubuntu&logoColor=E95420" alt="Ubuntu"></a>
 </p>
 
 ### Infraestructura y virtualización
 
 <p>
-  <a href="./technologies/proxmox.md">
-    <img src="https://img.shields.io/badge/Proxmox-18181B?style=for-the-badge&logo=proxmox&logoColor=E57000" alt="Proxmox">
-  </a>
-  <a href="./technologies/hestiacp.md">
-    <img src="https://img.shields.io/badge/HestiaCP-18181B?style=for-the-badge" alt="HestiaCP">
-  </a>
-  <a href="./technologies/fossbilling.md">
-    <img src="https://img.shields.io/badge/FOSSBilling-18181B?style=for-the-badge" alt="FOSSBilling">
-  </a>
-  <a href="./technologies/redes.md">
-    <img src="https://img.shields.io/badge/Redes-18181B?style=for-the-badge" alt="Redes">
-  </a>
+  <a href="./technologies/proxmox.md"><img src="https://img.shields.io/badge/Proxmox-18181B?style=for-the-badge&logo=proxmox&logoColor=E57000" alt="Proxmox"></a>
+  <a href="./technologies/hestiacp.md"><img src="https://img.shields.io/badge/HestiaCP-18181B?style=for-the-badge" alt="HestiaCP"></a>
+  <a href="./technologies/fossbilling.md"><img src="https://img.shields.io/badge/FOSSBilling-18181B?style=for-the-badge" alt="FOSSBilling"></a>
+  <a href="./technologies/redes.md"><img src="https://img.shields.io/badge/Redes-18181B?style=for-the-badge" alt="Redes"></a>
 </p>
 
 ### Desarrollo y bases de datos
 
 <p>
-  <a href="./technologies/html.md">
-    <img src="https://img.shields.io/badge/HTML5-18181B?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML5">
-  </a>
-  <a href="./technologies/css.md">
-    <img src="https://img.shields.io/badge/CSS-18181B?style=for-the-badge&logo=css&logoColor=663399" alt="CSS">
-  </a>
-  <a href="./technologies/php.md">
-    <img src="https://img.shields.io/badge/PHP-18181B?style=for-the-badge&logo=php&logoColor=777BB4" alt="PHP">
-  </a>
-  <a href="./technologies/mysql.md">
-    <img src="https://img.shields.io/badge/MySQL-18181B?style=for-the-badge&logo=mysql&logoColor=4479A1" alt="MySQL">
-  </a>
+  <a href="./technologies/html.md"><img src="https://img.shields.io/badge/HTML5-18181B?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML5"></a>
+  <a href="./technologies/css.md"><img src="https://img.shields.io/badge/CSS-18181B?style=for-the-badge&logo=css&logoColor=663399" alt="CSS"></a>
+  <a href="./technologies/php.md"><img src="https://img.shields.io/badge/PHP-18181B?style=for-the-badge&logo=php&logoColor=777BB4" alt="PHP"></a>
+  <a href="./technologies/mysql.md"><img src="https://img.shields.io/badge/MySQL-18181B?style=for-the-badge&logo=mysql&logoColor=4479A1" alt="MySQL"></a>
 </p>
 
 ### Herramientas de trabajo
 
 <p>
-  <a href="./technologies/git.md">
-    <img src="https://img.shields.io/badge/Git-18181B?style=for-the-badge&logo=git&logoColor=F05032" alt="Git">
-  </a>
-  <a href="./technologies/github.md">
-    <img src="https://img.shields.io/badge/GitHub-18181B?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub">
-  </a>
-  <a href="./technologies/vscode.md">
-    <img src="https://img.shields.io/badge/Visual_Studio_Code-18181B?style=for-the-badge" alt="Visual Studio Code">
-  </a>
-  <a href="./technologies/xampp.md">
-    <img src="https://img.shields.io/badge/XAMPP-18181B?style=for-the-badge&logo=xampp&logoColor=FB7A24" alt="XAMPP">
-  </a>
+  <a href="./technologies/git.md"><img src="https://img.shields.io/badge/Git-18181B?style=for-the-badge&logo=git&logoColor=F05032" alt="Git"></a>
+  <a href="./technologies/github.md"><img src="https://img.shields.io/badge/GitHub-18181B?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub"></a>
+  <a href="./technologies/vscode.md"><img src="https://img.shields.io/badge/Visual_Studio_Code-18181B?style=for-the-badge" alt="Visual Studio Code"></a>
+  <a href="./technologies/xampp.md"><img src="https://img.shields.io/badge/XAMPP-18181B?style=for-the-badge&logo=xampp&logoColor=FB7A24" alt="XAMPP"></a>
 </p>
 
 ---
+
 
 ## Proyectos destacados
 
