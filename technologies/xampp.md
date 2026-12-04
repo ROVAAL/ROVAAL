@@ -155,7 +155,7 @@ Equipo Windows
   </a>
 
   <a href="./css.md">
-    <img src="https://img.shields.io/badge/CSS3-18181B?style=for-the-badge&logo=css&logoColor=663399">
+    <img src="https://img.shields.io/badge/CSS-18181B?style=for-the-badge&logo=css&logoColor=663399">
   </a>
 
   <a href="./windows.md">

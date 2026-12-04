@@ -7,7 +7,7 @@
 
   <img src="https://cdn.simpleicons.org/css/663399" width="100" alt="CSS">
 
-  <h1>CSS3</h1>
+  <h1>CSS</h1>
 
   <p><strong>Diseño web, interfaces visuales y personalización de aplicaciones</strong></p>
 

@@ -73,7 +73,7 @@ Mentalidad: Aprender, construir y evolucionar
 
 <p>
   <img src="https://img.shields.io/badge/HTML5-18181B?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML">
-  <img src="https://img.shields.io/badge/CSS3-18181B?style=for-the-badge&logo=css&logoColor=1572B6" alt="CSS">
+  <img src="https://img.shields.io/badge/CSS-18181B?style=for-the-badge&logo=css&logoColor=1572B6" alt="CSS">
   <img src="https://img.shields.io/badge/PHP-18181B?style=for-the-badge&logo=php&logoColor=777BB4" alt="PHP">
   <img src="https://img.shields.io/badge/MySQL-18181B?style=for-the-badge&logo=mysql&logoColor=4479A1" alt="MySQL">
 </p>

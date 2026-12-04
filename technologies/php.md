@@ -138,7 +138,7 @@ Funcionalidades implementadas:
   </a>
 
   <a href="./css.md">
-    <img src="https://img.shields.io/badge/CSS3-18181B?style=for-the-badge&logo=css&logoColor=1572B6">
+    <img src="https://img.shields.io/badge/CSS-18181B?style=for-the-badge&logo=css&logoColor=1572B6">
   </a>
 
   <a href="./mysql.md">
