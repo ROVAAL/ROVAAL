@@ -77,7 +77,7 @@ Utilizo Visual Studio Code como editor principal
 para desarrollar proyectos académicos, gestionar
 documentación técnica y organizar código.
 
-### ROVAAL — Future Corporate
+### ROVAAL
 
 Desarrollo y mantenimiento de mi perfil profesional
 de GitHub mediante Visual Studio Code.

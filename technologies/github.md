@@ -72,7 +72,7 @@ Utilizo GitHub como plataforma para documentar,
 organizar y publicar mis proyectos tecnológicos,
 además de construir mi portafolio profesional.
 
-### ROVAAL — Future Corporate
+### ROVAAL
 
 Proyecto de desarrollo de mi identidad digital
 y perfil profesional dentro de GitHub.

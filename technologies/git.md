@@ -74,7 +74,7 @@ Actualmente utilizo Git como herramienta de control
 de versiones para gestionar mis proyectos,
 documentación técnica y perfil profesional.
 
-### ROVAAL — Future Corporate
+### ROVAAL
 
 Desarrollo y mantenimiento de mi perfil profesional
 mediante un repositorio Git.
