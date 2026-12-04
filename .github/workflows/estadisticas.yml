@@ -190,6 +190,162 @@ jobs:
 
           print("Estadísticas generadas correctamente.")
 
+
+          # Generar tarjeta de lenguajes
+
+          from collections import Counter
+          from xml.sax.saxutils import escape
+          import math
+
+          lenguajes = Counter()
+
+          for repo in repositorios:
+              if repo["fork"] or repo["name"].lower() == usuario.lower():
+                  continue
+
+              datos = consultar_api(repo["languages_url"])
+              lenguajes.update(datos)
+
+          total = sum(lenguajes.values())
+
+          colores = {
+              "HTML": "#E34F26",
+              "CSS": "#663399",
+              "PHP": "#777BB4",
+              "Python": "#3572A5",
+              "JavaScript": "#F1E05A",
+              "TypeScript": "#3178C6",
+              "Shell": "#89E051",
+              "Java": "#B07219",
+              "Dockerfile": "#384D54",
+              "SQL": "#4479A1",
+              "Otros": "#71717A"
+          }
+
+          segmentos = ""
+          leyenda = ""
+
+          if total > 0:
+              principales = lenguajes.most_common(5)
+              otros = total - sum(valor for _, valor in principales)
+
+              if otros > 0:
+                  principales.append(("Otros", otros))
+
+              circunferencia = 2 * math.pi * 66
+              desplazamiento = 0
+
+              for indice, (nombre, cantidad) in enumerate(principales):
+                  porcentaje = cantidad / total * 100
+                  longitud = circunferencia * porcentaje / 100
+                  color = colores.get(nombre, "#8B5CF6")
+                  y = 116 + indice * 30
+
+                  segmentos += f'''
+                  <circle cx="115" cy="190" r="66"
+                      fill="none"
+                      stroke="{color}"
+                      stroke-width="20"
+                      stroke-dasharray="{longitud} {circunferencia-longitud}"
+                      stroke-dashoffset="{-desplazamiento}"
+                      transform="rotate(-90 115 190)"/>
+                  '''
+
+                  desplazamiento += longitud
+
+                  leyenda += f'''
+                  <circle cx="220" cy="{y-4}" r="5"
+                          fill="{color}"/>
+                  <text x="235" y="{y}" font-size="13"
+                        fill="#E4E4E7">{escape(nombre)}</text>
+                  <text x="470" y="{y}" font-size="13"
+                        fill="#A78BFA" font-weight="bold"
+                        text-anchor="end">{porcentaje:.1f}%</text>
+                  '''
+
+          else:
+              leyenda = '''
+              <text x="235" y="175" fill="#E4E4E7"
+                    font-size="13">Sin lenguajes registrados</text>
+              <text x="235" y="200" fill="#A1A1AA"
+                    font-size="11">Pendiente de publicar proyectos</text>
+              '''
+
+          svg_lenguajes = f'''
+          <svg xmlns="http://www.w3.org/2000/svg"
+               width="500" height="375"
+               viewBox="0 0 500 375">
+
+            <defs>
+              <linearGradient id="acento">
+                <stop offset="0%" stop-color="#8B5CF6"/>
+                <stop offset="100%" stop-color="#60A5FA"/>
+              </linearGradient>
+
+              <linearGradient id="fondo" x2="1" y2="1">
+                <stop offset="0%" stop-color="#09090B"/>
+                <stop offset="100%" stop-color="#151022"/>
+              </linearGradient>
+            </defs>
+
+            <rect x="1" y="1" width="498" height="373"
+                  rx="15" fill="url(#fondo)"
+                  stroke="#8B5CF6" stroke-width="1"/>
+
+            <g font-family="Verdana, Arial, sans-serif">
+
+              <text x="25" y="38" fill="#A78BFA"
+                    font-size="22" font-weight="bold">
+                Lenguajes más utilizados
+              </text>
+
+              <rect x="25" y="75" width="450" height="2"
+                    fill="url(#acento)"/>
+
+              <circle cx="115" cy="190" r="66"
+                      fill="none" stroke="#272234"
+                      stroke-width="20"/>
+
+              {segmentos}
+
+              <text x="115" y="188" text-anchor="middle"
+                    fill="#A78BFA" font-size="17"
+                    font-weight="bold">ROVAAL</text>
+
+              <text x="115" y="208" text-anchor="middle"
+                    fill="#A1A1AA" font-size="11">
+                Lenguajes
+              </text>
+
+              {leyenda}
+
+              <line x1="25" y1="320" x2="475" y2="320"
+                    stroke="#302640"/>
+
+              <text x="250" y="341" text-anchor="middle"
+                    fill="#A1A1AA" font-size="11">
+                Última actualización: {fecha}
+              </text>
+
+              <text x="250" y="358" text-anchor="middle"
+                    fill="#8B5CF6" font-size="10">
+                Aprender. Construir. Evolucionar.
+              </text>
+
+            </g>
+          </svg>
+          '''
+
+          archivo_lenguajes = carpeta / "lenguajes.svg"
+
+          archivo_lenguajes.write_text(
+              svg_lenguajes,
+              encoding="utf-8"
+          )
+
+          print("Tarjeta de lenguajes generada correctamente.")
+
+
           PYTHON
 
       - name: Publicar estadísticas
@@ -197,7 +353,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          git add assets/stats/estadisticas.svg
+          git add assets/stats/estadisticas.svg assets/stats/lenguajes.svg
 
           if git diff --cached --quiet; then
             echo "No hay cambios que publicar."

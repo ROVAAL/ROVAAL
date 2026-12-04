@@ -168,11 +168,13 @@ Estas áreas representan mis objetivos de especialización futura.
 
 <div align="center">
 
-  <img src="./assets/stats/estadisticas.svg" width="495" alt="Estadísticas de GitHub de ROVAAL">
+  <img src="./assets/stats/estadisticas.svg" width="48%" alt="Estadísticas de GitHub">
+  <img src="./assets/stats/lenguajes.svg" width="48%" alt="Lenguajes más utilizados">
 
 </div>
 
 ---
+
 
 ## Principios de trabajo
 
