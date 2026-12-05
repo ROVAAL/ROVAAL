@@ -63,7 +63,7 @@
           font-size="15">Contribuciones del último año</text>
     <text x="465" y="258" fill="#A78BFA"
           font-size="17" font-weight="bold"
-          text-anchor="end">30</text>
+          text-anchor="end">31</text>
     
     <circle cx="30" cy="290" r="4" fill="#60A5FA"/>
     <text x="48" y="295" fill="#E4E4E7"
@@ -78,7 +78,7 @@
 
     <text x="250" y="341" text-anchor="middle"
           fill="#A1A1AA" font-size="11">
-      Última actualización: 04/12/2026
+      Última actualización: 05/12/2026
     </text>
 
     <text x="250" y="358" text-anchor="middle"
