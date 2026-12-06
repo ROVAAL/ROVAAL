@@ -165,6 +165,7 @@ Estas áreas representan mis objetivos de especialización futura.
 ---
 
 
+
 ## Estadísticas de GitHub
 
 <div align="center">
@@ -176,9 +177,14 @@ Estas áreas representan mis objetivos de especialización futura.
 
   <img src="./assets/stats/racha.svg" width="97%" alt="Racha de contribuciones">
 
+  <br>
+
+  <img src="./assets/stats/actividad.svg" width="97%" alt="Gráfico de actividad de GitHub">
+
 </div>
 
 ---
+
 
 
 
