@@ -1,0 +1,248 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1000" height="465"
+     viewBox="0 0 1000 465">
+
+  <defs>
+
+    <linearGradient id="acento">
+      <stop offset="0%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#60A5FA"/>
+    </linearGradient>
+
+    <linearGradient id="fondo" x2="1" y2="1">
+      <stop offset="0%" stop-color="#09090B"/>
+      <stop offset="100%" stop-color="#151022"/>
+    </linearGradient>
+
+    <linearGradient id="relleno"
+                    x1="0%" y1="0%"
+                    x2="0%" y2="100%">
+
+      <stop offset="0%"
+            stop-color="#8B5CF6"
+            stop-opacity="0.45"/>
+
+      <stop offset="100%"
+            stop-color="#8B5CF6"
+            stop-opacity="0.02"/>
+
+    </linearGradient>
+
+  </defs>
+
+  <rect x="1" y="1"
+        width="998" height="463"
+        rx="15"
+        fill="url(#fondo)"
+        stroke="#8B5CF6"/>
+
+  <g font-family="Verdana, Arial, sans-serif">
+
+    <text x="30" y="40"
+          fill="#A78BFA"
+          font-size="24"
+          font-weight="bold">
+      Actividad de ROVAAL
+    </text>
+
+    <text x="30" y="64"
+          fill="#A1A1AA"
+          font-size="13">
+      Contribuciones durante los últimos 30 días
+    </text>
+
+    <rect x="30" y="80"
+          width="940" height="2"
+          fill="url(#acento)"/>
+
+    
+    <line x1="65" y1="300.0"
+          x2="965" y2="300.0"
+          stroke="#302640"
+          stroke-dasharray="4 5"/>
+
+    <text x="48" y="304.0"
+          fill="#A1A1AA"
+          font-size="12"
+          text-anchor="end">
+      0
+    </text>
+    
+    <line x1="65" y1="251.25"
+          x2="965" y2="251.25"
+          stroke="#302640"
+          stroke-dasharray="4 5"/>
+
+    <text x="48" y="255.25"
+          fill="#A1A1AA"
+          font-size="12"
+          text-anchor="end">
+      7
+    </text>
+    
+    <line x1="65" y1="202.5"
+          x2="965" y2="202.5"
+          stroke="#302640"
+          stroke-dasharray="4 5"/>
+
+    <text x="48" y="206.5"
+          fill="#A1A1AA"
+          font-size="12"
+          text-anchor="end">
+      14
+    </text>
+    
+    <line x1="65" y1="153.75"
+          x2="965" y2="153.75"
+          stroke="#302640"
+          stroke-dasharray="4 5"/>
+
+    <text x="48" y="157.75"
+          fill="#A1A1AA"
+          font-size="12"
+          text-anchor="end">
+      21
+    </text>
+    
+    <line x1="65" y1="105.0"
+          x2="965" y2="105.0"
+          stroke="#302640"
+          stroke-dasharray="4 5"/>
+
+    <text x="48" y="109.0"
+          fill="#A1A1AA"
+          font-size="12"
+          text-anchor="end">
+      28
+    </text>
+    
+
+    <polygon points="65,300 65.00,300.00 96.03,300.00 127.07,300.00 158.10,300.00 189.14,300.00 220.17,300.00 251.21,300.00 282.24,300.00 313.28,279.11 344.31,300.00 375.34,300.00 406.38,300.00 437.41,300.00 468.45,300.00 499.48,300.00 530.52,300.00 561.55,300.00 592.59,300.00 623.62,300.00 654.66,300.00 685.69,300.00 716.72,300.00 747.76,300.00 778.79,300.00 809.83,300.00 840.86,300.00 871.90,300.00 902.93,105.00 933.97,300.00 965.00,300.00 965,300"
+             fill="url(#relleno)"/>
+
+    <polyline points="65.00,300.00 96.03,300.00 127.07,300.00 158.10,300.00 189.14,300.00 220.17,300.00 251.21,300.00 282.24,300.00 313.28,279.11 344.31,300.00 375.34,300.00 406.38,300.00 437.41,300.00 468.45,300.00 499.48,300.00 530.52,300.00 561.55,300.00 592.59,300.00 623.62,300.00 654.66,300.00 685.69,300.00 716.72,300.00 747.76,300.00 778.79,300.00 809.83,300.00 840.86,300.00 871.90,300.00 902.93,105.00 933.97,300.00 965.00,300.00"
+              fill="none"
+              stroke="url(#acento)"
+              stroke-width="3"
+              stroke-linejoin="round"
+              stroke-linecap="round"/>
+
+    
+        <circle cx="313.2758620689655" cy="279.10714285714283" r="4"
+                fill="#60A5FA"
+                stroke="#09090B"
+                stroke-width="2"/>
+        
+        <circle cx="902.9310344827586" cy="105.0" r="4"
+                fill="#60A5FA"
+                stroke="#09090B"
+                stroke-width="2"/>
+        
+
+    
+    <text x="65.0" y="325"
+          text-anchor="middle"
+          fill="#A1A1AA"
+          font-size="12">
+      07 nov
+    </text>
+    
+    <text x="282.2413793103448" y="325"
+          text-anchor="middle"
+          fill="#A1A1AA"
+          font-size="12">
+      14 nov
+    </text>
+    
+    <text x="499.48275862068965" y="325"
+          text-anchor="middle"
+          fill="#A1A1AA"
+          font-size="12">
+      21 nov
+    </text>
+    
+    <text x="716.7241379310345" y="325"
+          text-anchor="middle"
+          fill="#A1A1AA"
+          font-size="12">
+      28 nov
+    </text>
+    
+    <text x="965.0" y="325"
+          text-anchor="middle"
+          fill="#A1A1AA"
+          font-size="12">
+      06 dic
+    </text>
+    
+
+    <line x1="30" y1="345"
+          x2="970" y2="345"
+          stroke="#302640"/>
+
+    <text x="167" y="378"
+          text-anchor="middle"
+          fill="#A78BFA"
+          font-size="28"
+          font-weight="bold">
+      31
+    </text>
+
+    <text x="167" y="400"
+          text-anchor="middle"
+          fill="#FAFAFA"
+          font-size="13">
+      Contribuciones
+    </text>
+
+    <text x="500" y="378"
+          text-anchor="middle"
+          fill="#A78BFA"
+          font-size="28"
+          font-weight="bold">
+      2
+    </text>
+
+    <text x="500" y="400"
+          text-anchor="middle"
+          fill="#FAFAFA"
+          font-size="13">
+      Días activos
+    </text>
+
+    <text x="833" y="378"
+          text-anchor="middle"
+          fill="#A78BFA"
+          font-size="28"
+          font-weight="bold">
+      28
+    </text>
+
+    <text x="833" y="400"
+          text-anchor="middle"
+          fill="#FAFAFA"
+          font-size="13">
+      Contribuciones en el mejor día
+    </text>
+
+    <line x1="30" y1="415"
+          x2="970" y2="415"
+          stroke="#302640"/>
+
+    <text x="500" y="435"
+          text-anchor="middle"
+          fill="#A1A1AA"
+          font-size="12">
+      Última actualización: 06/12/2026
+    </text>
+
+    <text x="500" y="452"
+          text-anchor="middle"
+          fill="#8B5CF6"
+          font-size="11">
+      Aprender. Construir. Evolucionar.
+    </text>
+
+  </g>
+</svg>
