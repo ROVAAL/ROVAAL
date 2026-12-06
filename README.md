@@ -166,6 +166,7 @@ Estas áreas representan mis objetivos de especialización futura.
 
 
 
+
 ## Estadísticas de GitHub
 
 <div align="center">
@@ -184,6 +185,17 @@ Estas áreas representan mis objetivos de especialización futura.
 </div>
 
 ---
+
+## Calendario de contribuciones
+
+<div align="center">
+
+  <img src="./assets/animations/serpiente.svg" width="97%" alt="Animación de contribuciones de ROVAAL">
+
+</div>
+
+---
+
 
 
 
