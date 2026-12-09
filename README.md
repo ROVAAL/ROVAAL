@@ -204,7 +204,7 @@ Estas áreas representan mis objetivos de especialización futura.
 
 <div align="center">
 
-  <img src="./assets/logos/rovaal-logo.png" width="110" alt="Logotipo ROVAAL">
+  <img src="./assets/banners/rovaal-banner.png" width="350" alt="Banner ROVAAL">
 
   <h3>ROVAAL</h3>
 
