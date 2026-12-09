@@ -67,24 +67,14 @@ sin necesidad de disponer de un servidor externo.
 He utilizado XAMPP como entorno de desarrollo local
 para implementar y probar aplicaciones web académicas.
 
-### Zero37
+### Entornos de desarrollo web local
 
-Aplicación web con autenticación, gestión de usuarios,
-control de permisos y panel de administración.
-
-Actividades realizadas:
-
-- Configuración del entorno de desarrollo.
-- Organización del proyecto en htdocs.
-- Administración de servicios web.
-- Ejecución de aplicaciones PHP.
-- Gestión de bases de datos.
-- Pruebas de autenticación.
-- Comprobación de permisos de acceso.
-- Configuración de conectividad en red local.
-- Diagnóstico y resolución de incidencias.
+Implementación y configuración de entornos locales
+para el desarrollo y las pruebas de aplicaciones web
+con PHP y bases de datos relacionales.
 
 ### Arquitectura del entorno
+
 
 ```text
 Equipo Windows
@@ -95,7 +85,7 @@ Equipo Windows
       |      |
       |     PHP
       |      |
-      |   Zero37
+      |  Aplicaciones web
       |
       +--- MariaDB / MySQL
       |      |
@@ -103,6 +93,7 @@ Equipo Windows
       |
       +--- phpMyAdmin
 ```
+
 
 ---
 

@@ -76,14 +76,15 @@ y desarrollar aplicaciones web.
 
 ## 03 | Experiencia práctica
 
-He utilizado PHP en el desarrollo de Zero37,
-una aplicación web académica ejecutada en un entorno
-local mediante XAMPP y MySQL.
+He utilizado PHP en el desarrollo de aplicaciones web
+académicas ejecutadas en entornos locales mediante
+XAMPP y bases de datos relacionales.
 
-### Zero37
+### Desarrollo backend y administración de usuarios
 
-Aplicación web con autenticación, gestión de usuarios,
-control de permisos y panel de administración.
+Implementación de funcionalidades relacionadas con
+la autenticación, gestión de usuarios, control de
+permisos y administración de aplicaciones web.
 
 Funcionalidades implementadas:
 
@@ -92,7 +93,9 @@ Funcionalidades implementadas:
 - Diferenciación entre administradores y usuarios.
 - Restricción de acceso a páginas administrativas.
 - Creación y administración de cuentas.
-- Gestión de créditos virtuales.
+- Almacenamiento seguro de contraseñas mediante hash.
+- Consultas SQL preparadas.
+- Protección CSRF.
 - Registro de operaciones.
 - Panel de administración.
 - Consulta de estadísticas.

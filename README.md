@@ -113,15 +113,6 @@ la administración de sistemas y la gestión de servicios.
 
 **Estado:** En fase de planificación.
 
-### Zero37
-
-Aplicación web académica con autenticación, gestión de usuarios,
-control de permisos, panel de administración y base de datos.
-
-**Tecnologías:** HTML, CSS, PHP y MySQL.
-
-**Estado:** En desarrollo.
-
 ### ROVAAL
 
 Desarrollo de mi identidad digital y portafolio tecnológico

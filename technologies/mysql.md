@@ -82,21 +82,23 @@ académicas y proyectos de desarrollo web, aplicando
 conocimientos de diseño, estructuración y gestión
 de información mediante SQL.
 
-### Zero37
+### Integración con aplicaciones web
 
-Aplicación web académica que utiliza una base de datos
-relacional para almacenar y gestionar la información
-de la aplicación.
+Utilización de bases de datos relacionales para
+almacenar, consultar y gestionar información
+en aplicaciones web académicas.
 
-Funcionalidades relacionadas con la base de datos:
+Funcionalidades desarrolladas:
 
 - Almacenamiento de usuarios.
 - Gestión de roles y permisos.
-- Administración de créditos virtuales.
 - Registro de operaciones.
 - Historial de actividad.
 - Consulta de estadísticas.
 - Integración con PHP.
+- Consultas SQL preparadas.
+- Transacciones SQL.
+- Integridad de los datos.
 
 ### Diseño de bases de datos
 

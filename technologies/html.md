@@ -81,13 +81,13 @@ Características:
 - Formularios de contacto.
 - Identidad visual corporativa.
 
-### Zero37
+### Desarrollo de aplicaciones web
 
-Aplicación web académica con gestión de usuarios,
-autenticación y panel de administración.
+Desarrollo de interfaces web para proyectos académicos
+con autenticación, gestión de usuarios y administración.
 
-HTML se utiliza para estructurar las interfaces
-y los formularios de la aplicación.
+HTML se utiliza para estructurar las interfaces,
+formularios y contenidos de las aplicaciones.
 
 Tecnologías utilizadas:
 

@@ -96,11 +96,6 @@ Actividades realizadas:
 Desarrollo de una página web corporativa orientada
 a servicios tecnológicos e infraestructura Cloud.
 
-### Zero37
-
-Desarrollo de una aplicación web académica mediante
-HTML, CSS, PHP y bases de datos relacionales.
-
 ---
 
 ## 04 | Entorno de trabajo

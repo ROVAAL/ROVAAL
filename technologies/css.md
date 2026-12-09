@@ -69,23 +69,21 @@ He utilizado CSS en el desarrollo de interfaces web,
 especialmente en proyectos académicos relacionados
 con aplicaciones y paneles de administración.
 
-### Zero37
+### Desarrollo de interfaces web
 
-Aplicación web con autenticación, gestión de usuarios,
-control de permisos y panel de administración.
-
-CSS se utiliza para definir la identidad visual de la
-aplicación mediante una estética oscura y futurista.
+Desarrollo de interfaces para aplicaciones web académicas,
+formularios y paneles de administración.
 
 Elementos desarrollados:
 
-- Diseño del inicio de sesión.
+- Diseño de formularios de autenticación.
 - Menús laterales de navegación.
 - Paneles de administración.
 - Personalización de botones.
 - Presentación de estadísticas.
 - Diseño de interfaces de usuario.
-- Identidad visual de la aplicación.
+- Identidad visual de aplicaciones.
+- Diseño responsive.
 
 Tecnologías utilizadas:
 
